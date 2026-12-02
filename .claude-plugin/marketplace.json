@@ -1,0 +1,5 @@
+{
+  "name": "cherry-blossom",
+  "owner": { "name": "sagidahan22" },
+  "plugins": [{ "name": "cherry-blossom", "source": "./" }]
+}
