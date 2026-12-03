@@ -26,6 +26,6 @@ claude plugin install cherry-blossom --marketplace sagidahan22/cherry-blossom
 
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `sagidahan22/cherry-blossom`, then Add plugin.
 
-This repository is private: installing it needs read access on GitHub and a git credential for github.com on your machine (an SSH key, or `gh auth login` then `gh auth setup-git`).
+This repository is public, so anyone can install it.
 
 Only one theme shows at a time, so turn off any other theme plugin you have installed.

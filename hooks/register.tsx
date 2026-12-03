@@ -203,7 +203,8 @@ export const register: Register = on => {
 
   on('ui.render', { component: 'Backdrop' }, ($, e, next) => {
     if (e.surface !== 'desktop' && e.surface !== 'mobile') return next(e)
-    if (e.props.plugin !== 'cherry-blossom') return next(e)
+    // Draw only this mod's own scene; an installed copy may carry a longer plugin name.
+    if (e.props.scene !== 'sakura') return next(e)
 
     const { Svg } = $.ui.resolve(e)
     return <Svg source={SCENE} alt="A cherry blossom tree with petals drifting down" isInteractive />
